@@ -7,15 +7,19 @@ Using Chat Application, Users can communicate with friends individually or in a 
 
 ![UML](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/class%20diagram.PNG)
 
+Milestones
+
+The following are the 3 milestones or iterations added as follows:
+
+![milestones](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestones.PNG)
+
+
 Issues
 
 ![Closed_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Closed.PNG)
 
 ![Open_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Opened.PNG)
 
-Milestones
-
-![milestones](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestones.PNG)
 
 Milestone 1
 
