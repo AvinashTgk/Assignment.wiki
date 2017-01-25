@@ -4,4 +4,26 @@ UML CLASS DIAGRAM
 
 ![UML](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/class%20diagram.PNG)
 
+Issues
+
+![Closed_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Closed.PNG)
+
+![Open_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Opened.PNG)
+
+Milestones
+
+![milestones](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestones.PNG)
+
+Milestone 1
+
+![milestone1](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone1.PNG)
+
+Milestone 2
+
+![milestone2](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone2.PNG)
+
+Milestone 3
+
+![milestone3](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone3.PNG)
+
 
