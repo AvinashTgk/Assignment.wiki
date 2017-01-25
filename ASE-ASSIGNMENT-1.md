@@ -16,7 +16,11 @@ The following are the 3 milestones or iterations added as follows:
 
 Issues
 
+The following issues displayed are the closed issues:
+ 
 ![Closed_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Closed.PNG)
+
+The following issues displayed are the open issues:
 
 ![Open_issues](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Issues%20Opened.PNG)
 
