@@ -4,6 +4,7 @@ UML CLASS DIAGRAM
 
 Using Chat Application, Users can communicate with friends individually or in a group and can exchange media like images, video and location. 
 
+
 ![UML](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/class%20diagram.PNG)
 
 Issues
