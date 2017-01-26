@@ -27,13 +27,19 @@ The following issues displayed are the open issues:
 
 Milestone 1
 
+The following is the Burndown chart for Milestone1
+
 ![milestone1](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone1.PNG)
 
 Milestone 2
 
+The following is the Burndown chart for Milestone2
+
 ![milestone2](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone2.PNG)
 
 Milestone 3
+
+The following is the Burndown chart for Milestone3
 
 ![milestone3](https://github.com/AvinashTgk/Assignment/blob/master/Documentation/Milestone3.PNG)
 
